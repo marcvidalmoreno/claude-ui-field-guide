@@ -2,6 +2,10 @@
 
 A field guide to every interface element Claude can show in the Claude desktop app's Code tab: question cards, task list, next-step box, inline widgets, session cards, panes and more. For each element: what it's for, what you can do with it, its technical specs and a demo.
 
+![The question card page](docs/screenshot.png)
+
+**Live:** none yet
+
 > Unofficial. Not affiliated with or endorsed by Anthropic. "Claude" is a trademark of Anthropic.
 
 ## Why this exists
