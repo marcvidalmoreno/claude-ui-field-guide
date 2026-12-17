@@ -9,6 +9,15 @@ export default defineConfig({
 			description:
 				'Every interface element Claude can show in the Claude desktop app’s Code tab: purpose, actions, specs and a demo.',
 			customCss: ['./src/styles/mocks.css'],
+			// Vercel Web Analytics (cookie-free visitor counts). Stats: the project's Analytics tab on Vercel.
+			head: [
+				{
+					tag: 'script',
+					content:
+						'window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };',
+				},
+				{ tag: 'script', attrs: { defer: true, src: '/_vercel/insights/script.js' } },
+			],
 			// Element pages are short and have no headings worth listing.
 			tableOfContents: false,
 			components: {
